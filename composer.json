@@ -17,7 +17,7 @@
         "laravel/jetstream": "^5.3",
         "laravel/pennant": "^1.18",
         "laravel/sanctum": "^4.0",
-        "stripe/stripe-php": "^23",
+        "stripe/stripe-php": "^24.0.0",
         "symfony/http-client": "^8.2",
         "symfony/mailgun-mailer": "^8.1",
         "tightenco/ziggy": "^2.0"
