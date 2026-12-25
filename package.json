@@ -11,7 +11,7 @@
         "@tailwindcss/postcss": "^4.3.5",
         "@tailwindcss/typography": "^0.5.10",
         "@vitejs/plugin-vue": "^6.1.2",
-        "axios": "^1.22.0",
+        "axios": "^1.23.0",
         "concurrently": "^10.1.0",
         "laravel-vite-plugin": "^3.2.1",
         "postcss": "^8.5.35",
